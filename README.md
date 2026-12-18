@@ -44,3 +44,7 @@
 
 ![Claude Code 새 대화에서 "오늘 10일차야"로 스킬이 발동된 화면](images/claude-code-test.png)
 
+- 이어서 교재·노션 자료를 넣고 "자료 다 됐어"라고 하자, 3단계 도식도(목표 한 줄 → 이론·실습·참고 상자와 교재 쪽수)가 만들어졌다.
+
+![스킬이 만든 오늘 수업 도식도](images/claude-code-flow-diagram.webp)
+
